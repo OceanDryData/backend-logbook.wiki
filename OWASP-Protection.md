@@ -15,7 +15,7 @@ Alle dependencies worden op latest version behouden.
 Er zijn meerdere XSS attacks gedaan door OWASP ZAP, er zijn ~450 verschillende XSS attacks uitgevoerd op de applicatie en te zien in deze foto dat elke attack gefaald was dus de applicatie is goed beschermd.
 
 ### Password hashing
-Ik heb nog geen password hashing maar wel van plan op dit nog te implementeren
+Passwords worden gehashed bij het inloggen op de applicatie
 
 ### Store Secrets Securely
 Gezien de wachtwoorden voor de database in de application.properties staan zijn deze niet variabel. Omdat ze niet variabel zijn kunnen we de wachtwoorden nergens anders neerzetten dan daar.
